@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://projectkaenn.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Project%20Kaenn-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" /></a>
+  <a href="https://projectkaenn.page.gd/"><img src="https://img.shields.io/badge/Portfolio-Project%20Kaenn-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" /></a>
   <a href="mailto:vidiseptian.dev@gmail.com"><img src="https://img.shields.io/badge/Email-vidiseptian.dev%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8" /></a>
 </p>
 
 ---
 
 ### 🧑‍💻 About Me
-- 🔭 Currently building **[Project Kaenn](https://projectkaenn.vercel.app)** — curated digital product & web app showcase
+- 🔭 Currently building **[Project Kaenn](https://projectkaenn.page.gd/)** — curated digital product & web app showcase
 - 🌱 Exploring **Laravel, Inertia.js, Next.js, and Web Security**
 - 💬 Ask me about **Laravel, React, Next.js, Tailwind CSS, Vite**
 - ⚡ Fun fact: *I build production-ready web apps fueled by coffee and late-night debugging.*
